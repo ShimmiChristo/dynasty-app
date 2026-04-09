@@ -1,0 +1,57 @@
+/* [project]/components/SiteNav.module.css [app-client] (css) */
+.SiteNav-module__xVSxrG__wrap {
+  z-index: 40;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  background: #f4faffd1;
+  border-bottom: 1px solid #0d2b4329;
+  width: 100%;
+  position: sticky;
+  top: 0;
+}
+
+.SiteNav-module__xVSxrG__inner {
+  justify-content: space-between;
+  align-items: center;
+  gap: .8rem;
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: .65rem 1rem;
+  display: flex;
+}
+
+.SiteNav-module__xVSxrG__brand {
+  color: #0f3655;
+  letter-spacing: .02em;
+  font-weight: 800;
+}
+
+.SiteNav-module__xVSxrG__nav {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .45rem;
+  display: flex;
+}
+
+.SiteNav-module__xVSxrG__link {
+  color: #274f6d;
+  border: 1px solid #0000;
+  border-radius: 999px;
+  padding: .44rem .72rem;
+  font-size: .92rem;
+  font-weight: 600;
+}
+
+.SiteNav-module__xVSxrG__link:hover {
+  background: #fffc;
+  border-color: #b6cee0;
+}
+
+.SiteNav-module__xVSxrG__active {
+  color: #fff;
+  background: #1f5d86;
+  border-color: #1f5d86;
+}
+
+/*# sourceMappingURL=components_SiteNav_module_css_0w3-wzy._.single.css.map*/

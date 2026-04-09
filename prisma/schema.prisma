@@ -20,3 +20,119 @@ model User {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 }
+
+model League {
+  id          String        @id
+  name        String?
+  season      String?
+  status      String?
+  sport       String?
+  syncedAt    DateTime?
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  teams       Team[]
+  rosters     RosterEntry[]
+  contracts   Contract[]
+  syncRuns    SyncRun[]
+}
+
+model Team {
+  id              String        @id
+  leagueId        String
+  rosterId        Int
+  ownerId         String?
+  name            String
+  avatar          String?
+  startersCount   Int           @default(0)
+  playersCount    Int           @default(0)
+  wins            Int?
+  losses          Int?
+  ties            Int?
+  pointsFor       Float?
+  pointsAgainst   Float?
+  metadataJson    String?
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  league          League        @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  rosterEntries   RosterEntry[]
+  contracts       Contract[]
+
+  @@unique([leagueId, rosterId])
+}
+
+model Player {
+  id            String        @id
+  fullName      String?
+  firstName     String?
+  lastName      String?
+  position      String?
+  team          String?
+  yearsExp      Int?
+  age           Int?
+  status        String?
+  fantasyPos    String?
+  searchRank    Int?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  rosterEntries RosterEntry[]
+  contracts     Contract[]
+}
+
+model RosterEntry {
+  id         String   @id @default(cuid())
+  leagueId   String
+  teamId     String
+  playerId   String
+  slot       String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  league     League   @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  team       Team     @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  player     Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+
+  @@unique([leagueId, teamId, playerId, slot])
+  @@index([leagueId, teamId])
+  @@index([leagueId, playerId])
+}
+
+model Contract {
+  id                String   @id @default(cuid())
+  leagueId          String
+  teamId            String
+  playerId          String
+  season            Int
+  teamSleeperRoster Int
+  contractType      String?
+  startYear         Int?
+  endYear           Int?
+  annualSalary      Float?
+  guaranteedAmount  Float?
+  status            String?
+  notes             String?
+  sourceRowNumber   Int?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  league            League   @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  team              Team     @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  player            Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+
+  @@unique([leagueId, season, teamSleeperRoster, playerId])
+  @@index([leagueId, teamId])
+  @@index([leagueId, playerId])
+}
+
+model SyncRun {
+  id              String   @id @default(cuid())
+  leagueId        String
+  status          String
+  startedAt       DateTime @default(now())
+  completedAt     DateTime?
+  message         String?
+  teamsSynced     Int      @default(0)
+  playersSynced   Int      @default(0)
+  rostersSynced   Int      @default(0)
+  contractsSynced Int      @default(0)
+  league          League   @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+
+  @@index([leagueId, startedAt])
+}

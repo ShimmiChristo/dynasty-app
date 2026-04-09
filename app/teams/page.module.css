@@ -1,0 +1,177 @@
+.page {
+  min-height: 100vh;
+  padding: clamp(1rem, 2.2vw, 1.7rem);
+  display: grid;
+  gap: 1rem;
+}
+
+.headerCard,
+.emptyCard {
+  width: min(1140px, 100%);
+  margin: 0 auto;
+  border: 1px solid rgba(13, 44, 68, 0.2);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 30px rgba(13, 36, 58, 0.12);
+  padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+.headerCard h1,
+.emptyCard h1 {
+  color: #113653;
+  font-size: clamp(1.35rem, 2.8vw, 2rem);
+}
+
+.headerCard p,
+.emptyCard p {
+  color: #48657e;
+  margin-top: 0.4rem;
+}
+
+.grid {
+  width: min(1140px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 0.9rem;
+}
+
+.filtersCard {
+  width: min(1140px, 100%);
+  margin: 0 auto;
+  border: 1px solid rgba(13, 44, 68, 0.2);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 24px rgba(13, 36, 58, 0.1);
+  padding: 0.85rem;
+}
+
+.filtersGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.6rem;
+  align-items: end;
+}
+
+.filterField {
+  display: grid;
+  gap: 0.28rem;
+  color: #3f6280;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.filterField input,
+.filterField select {
+  border: 1px solid #c3d8e9;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.5rem 0.62rem;
+  color: #183f5f;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.clearButton {
+  border: 1px solid #c3d8e9;
+  background: #eff6fc;
+  color: #1f5378;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 0.5rem 0.72rem;
+  cursor: pointer;
+}
+
+.resultsLine {
+  margin-top: 0.62rem;
+  color: #466680;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.teamCard {
+  border: 1px solid rgba(13, 44, 68, 0.2);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 10px 24px rgba(13, 36, 58, 0.1);
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.teamHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.kicker {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4a6f8a;
+}
+
+.teamHead h2 {
+  margin-top: 0.18rem;
+  color: #113653;
+  font-size: 1.1rem;
+}
+
+.detailLink {
+  font-size: 0.82rem;
+  padding: 0.36rem 0.62rem;
+  border-radius: 999px;
+  background: #e8f2fa;
+  border: 1px solid #c5d9ea;
+  color: #1f5378;
+  font-weight: 600;
+}
+
+.rosterList {
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.row {
+  border: 1px solid #d8e6f2;
+  background: #f8fbfe;
+  border-radius: 10px;
+  padding: 0.5rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.playerBlock {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.playerBlock strong {
+  color: #0f3551;
+  font-size: 0.92rem;
+}
+
+.playerBlock span {
+  color: #4a6b84;
+  font-size: 0.78rem;
+}
+
+.contractBlock {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.contractBlock span {
+  font-size: 0.74rem;
+  color: #315977;
+  background: #e8f3fb;
+  border: 1px solid #c7dcec;
+  border-radius: 999px;
+  padding: 0.2rem 0.46rem;
+}

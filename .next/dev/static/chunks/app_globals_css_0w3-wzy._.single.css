@@ -1,0 +1,40 @@
+/* [project]/app/globals.css [app-client] (css) */
+:root {
+  --bg: #ecf4fa;
+  --bg-accent: #dce9f5;
+  --fg: #102238;
+}
+
+html {
+  height: 100%;
+}
+
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  color: var(--fg);
+  background: radial-gradient(circle at 20% 10%, #ffffffd9, transparent 45%),
+    linear-gradient(160deg, var(--bg), var(--bg-accent));
+  font-family: var(--font-geist-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  flex-direction: column;
+  display: flex;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/*# sourceMappingURL=app_globals_css_0w3-wzy._.single.css.map*/

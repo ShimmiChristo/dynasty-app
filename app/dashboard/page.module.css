@@ -6,7 +6,7 @@
 }
 
 .card {
-  width: min(100%, 620px);
+  width: min(100%, 860px);
   border: 1px solid rgba(15, 42, 67, 0.2);
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.9);

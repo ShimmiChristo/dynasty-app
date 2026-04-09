@@ -1,0 +1,4 @@
+{
+  "/api/public/teams/[teamId]/route": "app/api/public/teams/[teamId]/route.js",
+  "/teams/[teamId]/page": "app/teams/[teamId]/page.js"
+}

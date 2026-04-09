@@ -1,0 +1,158 @@
+.panel {
+  margin-top: 1rem;
+  border-radius: 14px;
+  background: #f7fbff;
+  border: 1px solid #d4e5f2;
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.headingRow h2 {
+  color: #123b5c;
+  font-size: 1.1rem;
+}
+
+.subtext {
+  color: #4c6b83;
+  font-size: 0.9rem;
+}
+
+.refreshButton {
+  border: 1px solid #bdd4e8;
+  background: #ecf5fd;
+  color: #1c547c;
+  border-radius: 8px;
+  padding: 0.35rem 0.6rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.buttonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.55rem;
+}
+
+.validatorRow {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.validateButton {
+  border: 1px solid #97bedb;
+  background: #dff0ff;
+  color: #15476b;
+  border-radius: 10px;
+  padding: 0.5rem 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.validateButton:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.jobButton {
+  border: 1px solid #bdd4e8;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 0.65rem;
+  text-align: left;
+  color: #204e71;
+  display: grid;
+  gap: 0.2rem;
+  cursor: pointer;
+}
+
+.jobButton strong {
+  font-size: 0.9rem;
+}
+
+.jobButton span {
+  font-size: 0.76rem;
+  color: #55748d;
+}
+
+.jobButton:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.ok {
+  color: #176339;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+.error {
+  color: #b22222;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.55rem;
+}
+
+.metaGrid div {
+  border: 1px solid #d5e6f3;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 0.55rem;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.metaGrid h3 {
+  font-size: 0.8rem;
+  color: #2f5f82;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.metaGrid p {
+  color: #264b69;
+  font-size: 0.84rem;
+}
+
+.validationBox {
+  border: 1px solid #d3e6f4;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 0.65rem;
+  display: grid;
+  gap: 0.24rem;
+}
+
+.validationBox h3 {
+  color: #1e4f73;
+  font-size: 0.9rem;
+}
+
+.validationBox p {
+  color: #315a79;
+  font-size: 0.82rem;
+}
+
+.issueList {
+  margin-top: 0.3rem;
+  padding-left: 1rem;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.issueList li {
+  color: #1f4f72;
+  font-size: 0.8rem;
+}

@@ -1,0 +1,74 @@
+/* [project]/app/teams/[teamId]/page.module.css [app-client] (css) */
+.page-module__Mm_U6W__page {
+  gap: 1rem;
+  min-height: 100vh;
+  padding: clamp(1rem, 2vw, 1.8rem);
+  display: grid;
+}
+
+.page-module__Mm_U6W__headerCard {
+  background: #ffffffeb;
+  border: 1px solid #0f2c4433;
+  border-radius: 20px;
+  width: min(100%, 1150px);
+  margin: 0 auto;
+  padding: clamp(1rem, 2.5vw, 1.8rem);
+  box-shadow: 0 14px 34px #0b253a1f;
+}
+
+.page-module__Mm_U6W__backLink {
+  color: #1f567d;
+  font-weight: 600;
+}
+
+.page-module__Mm_U6W__teamName {
+  color: #113550;
+  margin-top: .5rem;
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+}
+
+.page-module__Mm_U6W__subtitle {
+  color: #42617b;
+  margin-top: .45rem;
+}
+
+.page-module__Mm_U6W__tableWrap {
+  background: #fffffff0;
+  border: 1px solid #10304933;
+  border-radius: 16px;
+  width: min(100%, 1150px);
+  margin: 0 auto;
+  overflow-x: auto;
+  box-shadow: 0 16px 34px #0b253a1a;
+}
+
+.page-module__Mm_U6W__table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 940px;
+}
+
+.page-module__Mm_U6W__table thead {
+  background: #eaf3fb;
+}
+
+.page-module__Mm_U6W__table th, .page-module__Mm_U6W__table td {
+  text-align: left;
+  color: #163e5f;
+  border-bottom: 1px solid #d9e6f2;
+  padding: .7rem .75rem;
+  font-size: .9rem;
+}
+
+.page-module__Mm_U6W__table th {
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #396180;
+  font-size: .78rem;
+}
+
+.page-module__Mm_U6W__table tbody tr:nth-child(2n) {
+  background: #f8fbfe;
+}
+
+/*# sourceMappingURL=app_teams_%5BteamId%5D_page_module_0cdmy7j.css.map*/

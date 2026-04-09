@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/components/SiteNav.module.css"],"sourcesContent":[".wrap {\n  position: sticky;\n  top: 0;\n  z-index: 40;\n  width: 100%;\n  border-bottom: 1px solid rgba(13, 43, 67, 0.16);\n  background: rgba(244, 250, 255, 0.82);\n  backdrop-filter: blur(8px);\n}\n\n.inner {\n  width: min(1100px, 100%);\n  margin: 0 auto;\n  padding: 0.65rem 1rem;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 0.8rem;\n}\n\n.brand {\n  font-weight: 800;\n  color: #0f3655;\n  letter-spacing: 0.02em;\n}\n\n.nav {\n  display: flex;\n  align-items: center;\n  gap: 0.45rem;\n  flex-wrap: wrap;\n  justify-content: flex-end;\n}\n\n.link {\n  padding: 0.44rem 0.72rem;\n  border-radius: 999px;\n  border: 1px solid transparent;\n  color: #274f6d;\n  font-weight: 600;\n  font-size: 0.92rem;\n}\n\n.link:hover {\n  border-color: #b6cee0;\n  background: rgba(255, 255, 255, 0.8);\n}\n\n.active {\n  color: #fff;\n  background: #1f5d86;\n  border-color: #1f5d86;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;AAUA;;;;;;;;;;AAUA;;;;;;AAMA;;;;;;;;AAQA;;;;;;;;;AASA;;;;;AAKA"}}]
+}
